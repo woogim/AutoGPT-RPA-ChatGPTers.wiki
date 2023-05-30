@@ -7,3 +7,6 @@
 ## 폴리매스
 
 ## 자동화왕국
+
+## 오픈채팅 링크
+https://open.kakao.com/o/gaLAASdf
