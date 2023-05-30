@@ -7,6 +7,7 @@
 ## 폴리매스
 
 ## 자동화왕국
+https://www.auto-kingdom.co
 
 ## 오픈채팅 링크
 https://open.kakao.com/o/gaLAASdf
